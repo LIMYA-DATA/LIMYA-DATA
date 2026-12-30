@@ -5,6 +5,6 @@
 - 🚀 **Featured Project:** NG9-1-1 Road Centerline QC Validator — Automated `arcpy` script validated on 18,074 real Cumberland County, PA road segments
 - 📫 How to reach me: email me
 - 😄 Pronunciation: **LE-MH-YA** 
-- ⚡ I sometimes share my thoughts on **Youtube**
+- ⚡ I sometimes share my thoughts on **YouTube**
 
 
